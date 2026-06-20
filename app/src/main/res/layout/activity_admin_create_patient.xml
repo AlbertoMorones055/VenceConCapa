@@ -1,0 +1,113 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_warm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="776dp"
+            android:background="@drawable/card_premium"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Alta de paciente"
+                android:textColor="@color/primary_deep_blue"
+                android:textSize="27sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Ingresa datos del nuevo paciente y comparte su QR o codigo para que pueda ingresar."
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Nombre completo" />
+
+            <EditText
+                android:id="@+id/inputNewName"
+                style="@style/FormInput"
+                android:hint="Nombre del paciente" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Edad" />
+
+            <EditText
+                android:id="@+id/inputNewAge"
+                style="@style/FormInput"
+                android:hint="Edad"
+                android:inputType="number" />
+
+            <TextView
+                android:id="@+id/textView"
+                style="@style/FormLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Motivo de atención / adicción" />
+
+            <Spinner
+                android:id="@+id/spinnerTipoAdiccion"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:entries="@array/tipos_adiccion" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Centro CAPA" />
+
+            <Spinner
+                android:id="@+id/spinnerCenter"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/input_box"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp" />
+
+            <ImageView
+                android:id="@+id/imgQrGenerated"
+                android:layout_width="match_parent"
+                android:layout_height="167dp"
+                android:layout_marginTop="18dp"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/txtGeneratedCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:textColor="@color/primary_deep_blue"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnGeneratePatient"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/button_primary"
+                android:text="Generar paciente y QR"
+                android:textAllCaps="false"
+                android:textColor="@color/card_white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

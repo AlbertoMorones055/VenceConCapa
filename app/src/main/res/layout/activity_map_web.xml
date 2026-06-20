@@ -1,0 +1,4 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/background_warm">
+    <TextView android:layout_width="match_parent" android:layout_height="56dp" android:gravity="center" android:background="@color/primary_deep_blue" android:text="Mapa interactivo" android:textColor="@color/card_white" android:textSize="18sp" android:textStyle="bold" />
+    <WebView android:id="@+id/webMap" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>

@@ -1,0 +1,134 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_warm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_dark"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📝"
+                android:textSize="42sp" />
+
+            <TextView
+                android:id="@+id/txtAssignTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Asignar actividad"
+                android:textColor="@color/card_white"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtAssignSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Personaliza una actividad para el paciente."
+                android:textColor="#DCE6EA"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/card_premium"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Título de la actividad"
+                android:textColor="@color/primary_deep_blue"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/inputActivityTitle"
+                style="@style/FormInput"
+                android:layout_marginTop="8dp"
+                android:hint="Ej. Reflexión personal" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Descripción"
+                android:textColor="@color/primary_deep_blue"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/inputActivityDescription"
+                style="@style/FormInputBig"
+                android:layout_marginTop="8dp"
+                android:hint="Describe qué debe realizar el paciente..." />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Tipo de evidencia"
+                android:textColor="@color/primary_deep_blue"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerResponseType"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/input_box"
+                android:entries="@array/tipos_respuesta_actividad"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Fecha límite"
+                android:textColor="@color/primary_deep_blue"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/inputDueDate"
+                style="@style/FormInput"
+                android:layout_marginTop="8dp"
+                android:hint="Selecciona la fecha límite"
+                android:focusable="false"
+                android:clickable="true"
+                android:cursorVisible="false"
+                android:inputType="none" />
+
+            <Button
+                android:id="@+id/btnSaveActivity"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/button_primary"
+                android:text="Asignar actividad"
+                android:textAllCaps="false"
+                android:textColor="@color/card_white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

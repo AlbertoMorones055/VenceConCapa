@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_admin_home" android:icon="@drawable/ic_menu_home" android:title="Menú" />
+    <item android:id="@+id/nav_admin_patients" android:icon="@drawable/ic_menu_patients" android:title="Pacientes" />
+    <item android:id="@+id/nav_admin_logout" android:icon="@drawable/ic_menu_logout" android:title="Cerrar sesión" />
+</menu>

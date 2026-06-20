@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066469706387",
+    "project_id": "venceconcapa",
+    "storage_bucket": "venceconcapa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066469706387:android:dd0079d9efaf5564691b66",
+        "android_client_info": {
+          "package_name": "com.example.venceconcapa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQiwveyN_mIcSAfb1LfZw7q7h8KDAobzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

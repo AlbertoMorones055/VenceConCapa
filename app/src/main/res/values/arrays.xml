@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="tipos_adiccion">
+        <item>Alcohol</item>
+        <item>Tabaco</item>
+        <item>Otras sustancias</item>
+        <item>Pornografía</item>
+        <item>Apuestas</item>
+        <item>Redes sociales</item>
+        <item>Otro</item>
+    </string-array>
+
+    <string-array name="centros_capa">
+        <item>CAPA Zapopan II</item>
+        <item>CAPA Zapopan I</item>
+        <item>CAPA Coyula</item>
+        <item>CAPA Tonala</item>
+    </string-array>
+
+    <string-array name="frases_apoyo">
+        <item>Este momento pasará. Tú tienes la fuerza para elegir cuidarte.</item>
+        <item>No tienes que vencer todo el día, solo este momento.</item>
+        <item>Respira. Una decisión diferente puede cambiar tu camino.</item>
+        <item>Tu objetivo vale más que este impulso.</item>
+        <item>Hoy puedes demostrarte que sí tienes control.</item>
+        <item>Recuerda por qué empezaste. No estás solo.</item>
+        <item>Cada minuto que resistes también cuenta como avance.</item>
+    </string-array>
+
+    <string-array name="tipos_respuesta_actividad">
+        <item>Solo texto</item>
+        <item>Solo foto</item>
+        <item>Texto y foto</item>
+    </string-array>
+
+    <string-array name="actividades_inmediatas">
+        <item>Escribe cómo te sentirías si recaes y qué puedes hacer hoy para evitarlo.</item>
+        <item>Escribe tres razones por las que quieres continuar con tu proceso.</item>
+        <item>Respira profundamente durante dos minutos y escribe cómo te sientes después.</item>
+        <item>Lee tu objetivo personal y escribe qué ganarás si decides no recaer hoy.</item>
+        <item>Levántate, toma agua y cambia de lugar durante diez minutos.</item>
+        <item>Escribe qué personas te motivan a seguir mejorando.</item>
+        <item>Busca una actividad saludable para distraerte antes de tomar una decisión.</item>
+    </string-array>
+
+</resources>

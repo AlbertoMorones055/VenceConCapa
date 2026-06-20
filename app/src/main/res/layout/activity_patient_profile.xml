@@ -1,0 +1,233 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_warm">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_premium"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Crear perfil"
+                android:textColor="@color/primary_deep_blue"
+                android:textSize="27sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Completa tu información para personalizar tu experiencia dentro de VenceConCAPA."
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Foto de perfil" />
+
+            <ImageView
+                android:id="@+id/imgProfilePhoto"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/map_box"
+                android:scaleType="centerCrop"
+                android:src="@android:drawable/ic_menu_camera" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnTakeProfilePhoto"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_dark"
+                    android:text="Tomar foto"
+                    android:textAllCaps="false"
+                    android:textColor="@color/card_white"
+                    android:textStyle="bold" />
+
+                <Space
+                    android:layout_width="10dp"
+                    android:layout_height="1dp" />
+
+                <Button
+                    android:id="@+id/btnAttachProfilePhoto"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_primary"
+                    android:text="Adjuntar"
+                    android:textAllCaps="false"
+                    android:textColor="@color/card_white"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtProfilePhotoStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Aún no has agregado una foto."
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="ID de paciente" />
+
+            <EditText
+                android:id="@+id/inputPatientId"
+                style="@style/FormInput"
+                android:enabled="false" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Código de paciente / QR" />
+
+            <EditText
+                android:id="@+id/inputPatientCode"
+                style="@style/FormInput"
+                android:enabled="false" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Centro CAPA asignado" />
+
+            <EditText
+                android:id="@+id/inputPatientCenter"
+                style="@style/FormInput"
+                android:hint="Centro CAPA"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:inputType="none" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Nombre completo" />
+
+            <EditText
+                android:id="@+id/inputName"
+                style="@style/FormInput"
+                android:hint="Escribe tu nombre"
+                android:enabled="false"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Edad" />
+
+            <EditText
+                android:id="@+id/inputAge"
+                style="@style/FormInput"
+                android:hint="Ejemplo: 20"
+                android:inputType="number"
+                android:enabled="false"/>
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="¿Por qué estás aquí?" />
+
+            <EditText
+                android:id="@+id/inputAddiction"
+                style="@style/FormInput"
+                android:hint="Ejemplo: alcohol, tabaco, redes sociales..." />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Motivo por el que iniciaste tu proceso" />
+
+            <EditText
+                android:id="@+id/inputReason"
+                style="@style/FormInputBig"
+                android:hint="Escribe tu motivo principal" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Objetivo personal" />
+
+            <EditText
+                android:id="@+id/inputObjective"
+                style="@style/FormInputBig"
+                android:hint="Ejemplo: mejorar mi salud y recuperar mi tranquilidad" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="Horarios de riesgo" />
+
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Elige las horas en las que sueles sentir más tentación. Te enviaremos apoyo en esos momentos." />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/inputRiskStartTime"
+                    style="@style/FormInput"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:cursorVisible="false"
+                    android:focusable="false"
+                    android:hint="Hora 1"
+                    android:inputType="none" />
+
+                <Space
+                    android:layout_width="10dp"
+                    android:layout_height="1dp" />
+
+                <EditText
+                    android:id="@+id/inputRiskEndTime"
+                    style="@style/FormInput"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:cursorVisible="false"
+                    android:focusable="false"
+                    android:hint="Hora 2"
+                    android:inputType="none" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSaveProfile"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/button_primary"
+                android:text="Guardar y continuar"
+                android:textAllCaps="false"
+                android:textColor="@color/card_white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

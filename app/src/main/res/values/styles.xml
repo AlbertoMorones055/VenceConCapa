@@ -1,0 +1,41 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/primary_deep_blue</item>
+        <item name="android:navigationBarColor">@color/background_warm</item>
+        <item name="colorAccent">@color/secondary_sage</item>
+    </style>
+    <style name="FormLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">@color/text_charcoal</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="FormInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">@drawable/input_box</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:textColor">@color/text_charcoal</item>
+        <item name="android:textColorHint">#99A1AA</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="FormInputBig">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">92dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">@drawable/input_box</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:gravity">top</item>
+        <item name="android:textColor">@color/text_charcoal</item>
+        <item name="android:textColorHint">#99A1AA</item>
+        <item name="android:inputType">textMultiLine</item>
+    </style>
+</resources>

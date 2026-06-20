@@ -1,0 +1,32 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background_warm">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/card_green" android:gravity="center" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📅" android:textSize="42sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="Próxima cita" android:textColor="@color/card_white" android:textSize="25sp" android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Consulta la información de tu siguiente visita a CAPA "
+                android:textColor="#F2F7F4"
+                android:textSize="14sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:background="@drawable/card_premium" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Información de la cita" android:textColor="@color/primary_deep_blue" android:textSize="18sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Fecha" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/txtDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="12 de junio de 2026" android:textColor="@color/text_charcoal" android:textSize="18sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Hora" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/txtTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="10:30 AM" android:textColor="@color/text_charcoal" android:textSize="18sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Domicilio" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/txtPlace" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="CAPA Zapopan II, Zapopan, Jalisco" android:textColor="@color/text_charcoal" android:textSize="16sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Estado de la cita" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/txtStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:background="@drawable/button_primary" android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:text="Confirmada" android:textColor="@color/card_white" android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/card_gold" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Recordatorio previo" android:textColor="@color/primary_deep_blue" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="La aplicación te enviará una notificación 24 horas antes y otra 1 hora antes de tu cita." android:textColor="@color/text_charcoal" android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,15 @@
+<resources>
+    <color name="primary_deep_blue">#0F2A3D</color>
+    <color name="secondary_sage">#8FAF9B</color>
+    <color name="background_warm">#F7F4EF</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="accent_gold">#C8A96A</color>
+    <color name="text_charcoal">#1F2933</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="success_green">#5F8D75</color>
+    <color name="soft_alert">#C9705A</color>
+    <color name="danger_red">#B61E2E</color>
+    <color name="border_sage">#B7D0C1</color>
+    <color name="soft_gold_bg">#F5E7BD</color>
+    <color name="map_bg">#EAF2EC</color>
+</resources>

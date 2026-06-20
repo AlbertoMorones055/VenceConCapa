@@ -1,0 +1,4 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14dp" android:background="@drawable/card_premium" android:orientation="vertical" android:padding="18dp">
+    <TextView android:id="@+id/txtPlaceName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CAPA Zapopan II" android:textColor="@color/primary_deep_blue" android:textSize="18sp" android:textStyle="bold" />
+    <TextView android:id="@+id/txtPlaceDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Municipio: Zapopan, Jalisco" android:textColor="@color/text_secondary" android:textSize="14sp" />
+</LinearLayout>
